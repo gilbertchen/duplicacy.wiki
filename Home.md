@@ -4,5 +4,5 @@ This is still a work-in-progress.  We plan to consolidate all documentation here
 
 * [[Installation]]
 
-* Quick Start
+* [[Quick Start]]
 
