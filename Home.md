@@ -6,6 +6,8 @@ This is still a work-in-progress.  We plan to consolidate all documentation here
 
 [[Quick Start]]
 
+[[Storage Backends]]
+
 Command Reference
 * [[init]]
 * [[backup]]
