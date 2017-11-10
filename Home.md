@@ -27,5 +27,5 @@ Command Reference
 
 [[Cache]]
 
-[[Scripts]]
+[[Pre-Command and Post-Command Scripts]]
 
