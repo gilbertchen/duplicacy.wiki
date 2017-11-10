@@ -10,6 +10,7 @@ OPTIONS:
    -hash                    detect file differences by hash (rather than size and timestamp)
    -overwrite               overwrite existing files in the repository
    -delete                  delete files not in the snapshot
+   -ignore-owner            do not set the original uid/gid on restored files
    -stats                   show statistics during and after restore
    -threads <n>             number of downloading threads
    -limit-rate <kB/s>       the maximum download rate (in kilobytes/sec)
@@ -21,6 +22,8 @@ The *restore* command restores the repository to a previous revision.  By defaul
 By default the restore procedure will not overwriting existing files, unless the `-overwrite` option is specified.
 
 The `-delete` option indicates that files not in the snapshot will be removed.
+
+f the -ignore-owner option is specified, the restore procedure will not attempt to restore the original user/group id ownership on restored files (all restored files will be owned by the current user); this can be useful when restoring to a new or different machine.  This option is available in a version later than 2.0.9.
 
 If the `-stats` option is specified, statistical information such as transfer speed, and number of chunks will be displayed throughout the restore procedure.
 
