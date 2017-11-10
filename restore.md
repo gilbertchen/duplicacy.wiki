@@ -23,7 +23,7 @@ By default the restore procedure will not overwriting existing files, unless the
 
 The `-delete` option indicates that files not in the snapshot will be removed.
 
-f the -ignore-owner option is specified, the restore procedure will not attempt to restore the original user/group id ownership on restored files (all restored files will be owned by the current user); this can be useful when restoring to a new or different machine.  This option is available in a version later than 2.0.9.
+If the `-ignore-owner` option is specified, the restore procedure will not attempt to restore the original user/group id ownership on restored files (all restored files will be owned by the current user); this can be useful when restoring to a new or different machine.  This option is available in a version later than 2.0.9.
 
 If the `-stats` option is specified, statistical information such as transfer speed, and number of chunks will be displayed throughout the restore procedure.
 
