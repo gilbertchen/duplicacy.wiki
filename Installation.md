@@ -8,11 +8,11 @@ The executable named `duplicacy` will then be created under `$GOPATH/bin`.
 
 You can also build the executable manually after running the go get command.
 ```
-cd $GOPATH/src/github.com/gilbertchen
+cd $GOPATH/src/github.com/gilbertchen/duplicacy
 go build duplicacy/duplicacy_main.go
 ```
 
-The executable will be created under `$GOPATH/src/github.com/gilbertchen` with the name `duplicacy_main`.
+The executable will be created under `$GOPATH/src/github.com/gilbertchen/duplicacy` with the name `duplicacy_main`.
 
 To download the pre-built executable, please visit the [releases page](https://github.com/gilbertchen/duplicacy-cli/releases/latest) and select the binary that works for your platform.
 
@@ -33,4 +33,12 @@ If you fork the repository `github.com/gilbertchen/duplicacy` and clone the fork
 
 ```
 git clone https://github.com/yourusername/duplicacy $GOPATH/src/github.com/gilbertchen/duplicacy
+```
+
+# Cross compile
+
+An example for NAS boxes - ARM, Debian with 64k pages:
+```
+cd $GOPATH/src/github.com/gilbertchen/duplicacy
+env GOARCH=arm GOOS=linux go build -o duplicacy_linux64k_arm --ldflags "-R 65536" -v duplicacy/duplicacy_main.go
 ```
