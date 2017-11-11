@@ -37,7 +37,7 @@ git clone https://github.com/yourusername/duplicacy $GOPATH/src/github.com/gilbe
 
 # Cross compile
 
-An example for NAS boxes - ARM, Debian with 64k pages:
+An example for some NAS boxes - ARM, Debian with 64k pages:
 ```
 cd $GOPATH/src/github.com/gilbertchen/duplicacy
 env GOARCH=arm GOOS=linux go build -o duplicacy_linux64k_arm --ldflags "-R 65536" -v duplicacy/duplicacy_main.go
