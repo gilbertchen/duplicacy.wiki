@@ -49,7 +49,7 @@ Full details for the supported regular expression syntax and features are availa
 
 The path separator is always a "/", even on Windows.
 
-When matching a path against a list of patterns, the path is compared with the part after "i: or "e: one pattern at a time.  Therefore, the order of the patterns is significant.  If a match with an include pattern is found, the path is said to be included without further comparisons.  If a match with an exclude pattern is found, the path is said to be excluded without further comparison.  If a match is not found, the path will be excluded if all patterns are include patterns, but included otherwise.
+When matching a path against a list of patterns, the path is compared with the part after "i:" or "e:" one pattern at a time.  Therefore, the order of the patterns is significant.  If a match with an include pattern is found, the path is said to be included without further comparisons.  If a match with an exclude pattern is found, the path is said to be excluded without further comparison.  If a match is not found, the path will be excluded if all patterns are include patterns, but included otherwise.
 
 Some examples of regular expression filters are shown below:
 ```
