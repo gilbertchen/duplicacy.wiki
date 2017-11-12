@@ -57,7 +57,7 @@ Some examples of regular expression filters are shown below:
 i:\.sqlite$
 
 # exclude sqlite temp files
-e:.sqlite-.*$
+e:\.sqlite-.*$
 
 # exclude temporary file names
 e:.*/?~.*$
@@ -78,13 +78,13 @@ e:(?i).* Previews\.lrdata/.*$
 e:(?i)develop/qt[0-9]/.*$
 
 # exclude any git stuff
-e:.git/.*$
+e:\.git/.*$
 
 # exclude cisco anyconnect log files: matches .cisco/log/* or .cisco/vpn/log/*, etc
-e:.cisco/.*/?log/.*$
+e:\.cisco/.*/?log/.*$
 
 # exclude trash bin stuff
-e:.Trash/.*$
+e:\.Trash/.*$
 
 # exclude old firefox stuff
 e:Old Firefox Data/.*$
