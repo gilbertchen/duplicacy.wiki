@@ -20,3 +20,8 @@ Duplicacy will attempt to retrieve in three ways the storage password and the st
 | Hubic Token File | DUPLICACY_HUBIC_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_HUBIC_TOKEN | hubic_token |
 
 Note that the passwords stored in the environment variable and the preference need to be in plaintext and thus are insecure and should be avoided whenever possible.
+
+# Saving credentials to Duplicacy config file
+Use one of the above environment variables, but lowercase and remove duplicacy_
+
+Example: duplicacy set -key b2_id -value 6fdd6eeeefff
