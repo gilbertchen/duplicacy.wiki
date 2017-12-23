@@ -18,7 +18,7 @@ The *restore* command rolls back the repository to a previous revision:
 $ duplicacy restore -r 1
 ```
 
-Sometimes you may not want to run the restore operation directly from the original repository, as it may overwrite files that have not bee backed up.  Or you may want to run the restore operation from a different computer.  Duplicacy is very flexible in this regard, as it allows you to create a new repository no matter where it is.  As long as the new repository has the same repository id, Duplicacy will treat it as a clone of the original repository:
+Sometimes you may not want to run the restore operation directly from the original repository, as it may overwrite files that have not been backed up.  Or you may want to run the restore operation from a different computer.  Duplicacy is very flexible in this regard, as it allows you to create a new repository no matter where it is.  As long as the new repository has the same repository id, Duplicacy will treat it as a clone of the original repository:
 
 ```
 $ cd path/to/your/restore/dir   # this can be on the same or a different computer  
