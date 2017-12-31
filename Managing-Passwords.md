@@ -26,5 +26,7 @@ Note that the passwords stored in the environment variable and the preference ne
 Use one of the above environment variables, but lowercase and remove duplicacy_
 
 Example: duplicacy set -key b2_id -value 6fdd6eeeefff
+
 or: duplicacy set -key mybackupstorage_b2_id -value 6fdd6eeeefff
+
 or: duplicacy set -key b2_id -value "passphrase with spaces"
