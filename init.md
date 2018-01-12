@@ -3,7 +3,7 @@ SYNOPSIS:
    duplicacy init - Initialize the storage if necessary and the current directory as the repository
 
 USAGE:
-   duplicacy init [command options] <snapshot id> <storage url>
+   duplicacy init [command options] <repository id> <storage url>
 
 OPTIONS:
    -encrypt, -e                    encrypt the storage with a password
