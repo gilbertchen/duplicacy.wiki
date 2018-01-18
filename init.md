@@ -30,4 +30,4 @@ The `-iterations` option speicifies how many iterations are used to generate the
 
 The `-pref-dir` option controls the location of the preferences directory. If not specified, a directory named .duplicacy is created in the repository. If specified, it must point to a non-existing directory. The directory is created and a .duplicacy file is created in the repository. The .duplicacy file contains the absolute path name to the preferences directory.
 
-Once a storage has been initialized with these parameters, these parameters cannot be modified any more.
+Once a storage has been initialized with certain chunk-size parameters, these parameters cannot be modified any more. 
