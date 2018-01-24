@@ -70,7 +70,7 @@ This is because the `set` command writes the key/value pair to the `preferences`
 ```
 cd /path/to/folder1; duplicacy backup -storage gcd1
 ```
-6) To perform the backup of `folder2` use the command:
+4) To perform the backup of `folder2` use the command:
 ```
 cd /path/to/folder2; duplicacy backup -storage gcd1
 ```
