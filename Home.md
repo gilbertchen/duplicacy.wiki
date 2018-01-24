@@ -27,6 +27,7 @@ User Guide
 * [[Pre-Command and Post-Command Scripts]]
 
 Use Cases
+* [[Restore to a different folder or computer]]
 * [[Multiple repositories with different accounts of the same cloud storage service]]
 
 Design and Implementation
