@@ -29,6 +29,7 @@ User Guide
 
 Use Cases
 * [[Restore to a different folder or computer]]
+* [[Back up to multiple storages]]
 * [[Multiple repositories with different accounts of the same cloud storage service]]
 
 Design and Implementation
