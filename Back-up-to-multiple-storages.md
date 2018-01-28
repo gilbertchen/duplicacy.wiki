@@ -25,7 +25,7 @@ You can run the [[backup]] command again with the backup going to a different st
 duplicacy backup -storage offsite
 ```
 
-This works, but is not the best practice for two reasons.  First, running the backup twice consumes more CPU and disk resources and takes longer times.  Second, if some files change between these two backup command then you would get two different backups, making the management of backups on these two storages a bit more complex.
+This works, but is not the best practice for two reasons.  First, running the backup twice consumes more CPU and disk resources and takes longer times.  Second, if some files change between these two backup commands then you would get two different backups, making the management of backups on these two storages a bit more complex.
 
 The recommended way is to use the [[copy]] command to copy from the default storage to the additional storage.  This way, you'll always get identical backups on both storages:
 
@@ -33,7 +33,7 @@ The recommended way is to use the [[copy]] command to copy from the default stor
 duplicacy copy -from default -to offsite
 ```
 
-Of course you may be able to use third-party tools, such as rsync or rclone, to copy the content of one storage to another.  But compared with rsync/rclone, the [[copy]] command can copy only a selected set of revisions instead of everything.  Moreover, if two storages are set up differently (such as when one is encrypted and the other is not) then they [[copy]] command is your only choice.
+Of course you may be able to use third-party tools, such as rsync or rclone, to copy the content of one storage to another.  But compared with rsync/rclone, the [[copy]] command can copy only a selected set of revisions instead of everything.  Moreover, if two storages are set up differently (such as when one is encrypted and the other is not) then the [[copy]] command is your only choice.
 
 It is also possible to run the [[copy]] command directly on your onsite storage server.  All you need to do is to create a dummy repository on your onsite storage server, and then initialize it with the same default storage and add the same addition storage:
 
@@ -46,4 +46,4 @@ duplicacy add offsite repository_id offsite_storage_url
 duplicacy copy -from default -to offsite
 ```
 
-This not only frees your work computer from running the copy command, but also speeds up the copy process, since now Duplicacy can chunks from a local disk instead of over the network.
+This not only frees your work computer from running the copy command, but also speeds up the copy process, since now Duplicacy can read chunks from a local disk instead of over the network.
