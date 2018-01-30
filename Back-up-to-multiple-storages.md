@@ -35,7 +35,7 @@ duplicacy copy -from default -to offsite
 
 Of course you may be able to use third-party tools, such as rsync or rclone, to copy the content of one storage to another.  But compared with rsync/rclone, the [[copy]] command can copy only a selected set of revisions instead of everything.  Moreover, if two storages are set up differently (such as when one is encrypted and the other is not) then the [[copy]] command is your only choice.
 
-It is also possible to run the [[copy]] command directly on your onsite storage server.  All you need to do is to create a dummy repository on your onsite storage server, and then initialize it with the same default storage and add the same addition storage:
+It is also possible to run the [[copy]] command directly on your onsite storage server.  All you need to do is to create a dummy repository there, and then initialize it with the same default storage (but as a local disk) and add the same additional storage:
 
 ```
 # log in to your local storage server
