@@ -36,3 +36,7 @@ Design and Implementation
 * [[Lock-Free Deduplication]]
 * [[Snapshot Format]]
 * [[Encryption]]
+
+Utilities
+
+* [Scripts to automate Duplicacy on Windows](https://bitbucket.org/thebestpessimist/duplicacy-utils/src)  (contributed by [@TheBestPessimist](https://github.com/TheBestPessimist))
