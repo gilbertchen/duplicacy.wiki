@@ -47,3 +47,15 @@ duplicacy copy -from default -to offsite
 ```
 
 This not only frees your work computer from running the copy command, but also speeds up the copy process, since now Duplicacy can read chunks from a local disk instead of over the network.
+
+### Pruning
+It is worth mentioning that the [[copy]] command is non-destructive, so pruned data from one storage will not be automatically pruned on the copy.
+
+Example: `duplicacy copy -from onsite -to offsite`
+
+For a system running regular [[copy]] and [[prune]] operations, the following scenarios are possible:
+
+- If pruning onsite only, offsite storage will never be pruned.
+- If onsite pruning is equal to offsite pruning, this is perfectly fine.
+- If onsite pruning is more aggressive than offsite pruning, this would work (but is not a great idea).
+- If onsite pruning is less aggressive than offsite pruning, this would work (but be inefficient to keep copying data that will be imminently pruned). If you wanted to keep the offsite storage lighter than onsite you would need to use specific revision numbers during copy.
