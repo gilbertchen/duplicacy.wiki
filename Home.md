@@ -21,6 +21,7 @@ User Guide
     * [[add]]
     * [[set]]
     * [[copy]]
+* [[Global Options]]
 * [[Include/Exclude Patterns]]
 * [[Managing Passwords]]
 * [[Cache]]
