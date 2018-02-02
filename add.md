@@ -3,7 +3,7 @@ SYNOPSIS:
    duplicacy add - Add an additional storage to be used for the existing repository
 
 USAGE:
-   duplicacy add [command options] <storage name> <snapshot id> <storage url>
+   duplicacy add [command options] <storage name> <repository id> <storage url>
 
 OPTIONS:
    -encrypt, -e                    encrypt the storage with a password
