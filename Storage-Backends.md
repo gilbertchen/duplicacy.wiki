@@ -85,6 +85,17 @@ $ duplicacy prune -keep 0:360     # Keep no snapshots older than 360 days
 
 </details>
 
+<details>  <summary>DigitalOcean Spaces</summary>
+
+```
+Storage URL: s3://nyc3@nyc3.digitaloceanspaces.com/bucket/path/to/storage
+```
+
+[DigitalOcean Spaces](https://www.digitalocean.com/products/spaces/) is a s3-compatible cloud storage provided by DigitalOcean.  The storage cost starts at $5 per month for 250GB and $0.02 for each additional GB.  DigitalOcean Spaces has the lowest bandwidth cost (1TB free per account and $0.01/GB additionally) among those who charge bandwidth fees.  There are no API charges which further lowers the overall cost.
+
+</details>
+
+
 <details>  <summary>Google Cloud Storage</summary>
 
 ```
