@@ -30,3 +30,6 @@ Example: duplicacy set -key b2_id -value 6fdd6eeeefff
 or: duplicacy set -storage mybackupstorage -key b2_id -value 6fdd6eeeefff
 
 or: duplicacy set -key b2_id -value "passphrase with spaces"
+
+# Changing passwords
+To change passwords that have been stored in the keychain/keyring, use the [`list`](https://github.com/gilbertchen/duplicacy/wiki/list) command with the `-reset-passwords` option.
