@@ -41,7 +41,7 @@ The following pattern list includes only files under the directory foo/ but not 
 
 2. Regular Expression Matching
 
-Regular expression supported was added after the latest release 2.0.9, so you'll have to build from the latest source to get this feature.
+Regular expression supported was added in the release 2.0.10.
 
 An include pattern starts with "i:", and exclude pattern starts with "e:". The part of the filter after the include/exclude prefix must be a valid regular expression. The
 regular expression syntax is the same general syntax used by Perl, Python, and other languages.
