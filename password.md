@@ -7,7 +7,7 @@ USAGE:
 
 OPTIONS:
    -storage <storage name>  change the password used to access the specified storage
-   -iterations <i>          the number of iterations used in storage key deriviation (default is 16384)
+   -iterations <i>          the number of iterations used in storage key derivation (default is 16384)
 ```
 
 The *password* command decrypts the storage configuration file *config* using the old password, and re-encrypts the file
