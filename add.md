@@ -10,7 +10,7 @@ OPTIONS:
    -chunk-size, -c <size> 	   the average size of chunks (defaults to 4M)
    -max-chunk-size, -max <size>    the maximum size of chunks (defaults to chunk-size*4)
    -min-chunk-size, -min <size>    the minimum size of chunks (defaults to chunk-size/4)
-   -iterations <i>                 the number of iterations used in storage key deriviation (default is 16384)
+   -iterations <i>                 the number of iterations used in storage key derivation (default is 16384)
    -copy <storage name>            make the new storage copy-compatible with an existing one
    -bit-identical                  (when using -copy) make the new storage bit-identical to also allow rsync etc.
 ```
