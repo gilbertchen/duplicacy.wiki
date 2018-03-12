@@ -14,6 +14,6 @@ The *password* command decrypts the storage configuration file *config* using th
 using a new password.  It does not change all the encryption keys used to encrypt and decrypt chunk files,
 snapshot files, etc.
 
-The `-iterations` option speicifies how many iterations are used to generate the key that encrypts the `config` file from the storage password.
+The `-iterations` option specifies how many iterations are used to generate the key that encrypts the `config` file from the storage password.
 
 You can specify the storage to change the password for when working with multiple storages.
