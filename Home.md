@@ -22,7 +22,7 @@ User Guide
     * [[set]]
     * [[copy]]
 * [[Global Options]]
-* [[Exit Code]]
+* [[Exit Codes]]
 * [[Include/Exclude Patterns]]
 * [[Managing Passwords]]
 * [[Cache]]
