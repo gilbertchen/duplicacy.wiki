@@ -48,6 +48,17 @@ duplicacy copy -from default -to offsite
 
 This not only frees your work computer from running the copy command, but also speeds up the copy process, since now Duplicacy can read chunks from a local disk instead of over the network.
 
+If you're backing up to two cloud storage providers, issuing a [[copy]] command will cause all data to be downloaded from one cloud storage, and uploaded to the other. This can be slow, and may incur extra download costs. To avoid this - while maintaining duplicate backups - you can issue a "fake" backup to the destination cloud storage which will hopefully have many duplicate chunks with the "real" backup. The `copy` operation after will then copy the minimal amount from the source cloud storage.
+
+```
+duplicacy init my-backups --storage-name backblaze b2://bucket
+duplicacy add -copy backblaze wasabi my-backups wasabi://bucket
+duplicacy add wasabi-temp my-backups-temp wasabi://bucket
+duplicacy backup -storage backblaze
+duplicacy backup -storage wasabi-temp
+duplicacy copy -from backblaze -to wasabi
+```
+
 ### Pruning
 It is worth mentioning that the [[copy]] command is non-destructive, so pruned data from one storage will not be automatically pruned on the copy.
 
