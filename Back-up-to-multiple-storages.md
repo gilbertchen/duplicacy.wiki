@@ -48,14 +48,16 @@ duplicacy copy -from default -to offsite
 
 This not only frees your work computer from running the copy command, but also speeds up the copy process, since now Duplicacy can read chunks from a local disk instead of over the network.
 
-If you're backing up to two cloud storage providers, issuing a [[copy]] command will cause all data to be downloaded from one cloud storage, and uploaded to the other. This can be slow, and may incur extra download costs. To avoid this - while maintaining duplicate backups - you can issue a "fake" backup to the destination cloud storage which will hopefully have many duplicate chunks with the "real" backup. The `copy` operation after will then copy the minimal amount from the source cloud storage.
+### Multiple cloud storages without a local storage
+
+If you're backing up to two cloud storage providers without a local storage, issuing a [[copy]] command between two cloud storages will cause all data to be downloaded from one cloud storage, and uploaded to the other. This can be slow, and may incur extra download costs. To avoid this - while maintaining identical backups on both storages - you can add the destination storage twice, with two different repository ids.  One is used to issue "direct" backups to the destination cloud storage, and the other is used to copy backups from the source storage to the destination storage.  A "direct" backup will hopefully have many duplicate chunks with a "copied" backup performed later by a the `copy` operation (if there are files changes between the direct backup and the copy), thus significantly reducing the amount of traffic needed to download chunks from the source storage and to upload chunks to the destination storage.
 
 ```
 duplicacy init my-backups --storage-name backblaze b2://bucket
-duplicacy add -copy backblaze wasabi my-backups wasabi://bucket
-duplicacy add wasabi-temp my-backups-temp wasabi://bucket
+duplicacy add -copy backblaze wasabi my-backups wasabi://bucket    # used for copy
+duplicacy add wasabi-direct my-backups-direct wasabi://bucket      # used for direct backup
 duplicacy backup -storage backblaze
-duplicacy backup -storage wasabi-temp
+duplicacy backup -storage wasabi-direct
 duplicacy copy -from backblaze -to wasabi
 ```
 
