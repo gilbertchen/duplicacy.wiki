@@ -29,7 +29,7 @@ If the `-stats` option is specified, statistical information such as transfer sp
 
 The `-threads` option can be used to specify more than one thread to download chunks.
 
-The `-limit-rate` option sets a cap on the maximum upload rate.
+The `-limit-rate` option sets a cap on the maximum download rate.
 
 When the repository can have multiple storages (added by the *add* command), you can select the storage to restore from by specifying the storage name.
 
