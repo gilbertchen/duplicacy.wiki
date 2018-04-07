@@ -27,6 +27,7 @@ User Guide
 * [[Managing Passwords]]
 * [[Cache]]
 * [[Pre-Command and Post-Command Scripts]]
+* [[Chunk Size]]
 * [[Missing Chunks]]
 
 Use Cases
