@@ -27,7 +27,7 @@ Deleted cached snapshot test at revision 1
 
 This log indicates that these chunks were removed when the [[prune]] command was invoked with the `-exclusive` option, because these chunks are only referenced by the snapshot to be deleted, and the `-exclusive` assumes there weren't any other ongoing backups.
 
-This is an excerpt from the another prune log:
+This is an excerpt from another prune log:
 ```
 Marked fossil 909a14a87d185b11ec933dba7069fc2b3744288bb169929a3fc096879348b4fc
 Marked fossil 0e92f9aa69cc98cd3228fcfaea480585fe1ab64b098b86438a02f7a3c78e797a
