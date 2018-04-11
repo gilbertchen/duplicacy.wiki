@@ -6,10 +6,14 @@ USAGE:
    duplicacy copy [command options]
 
 OPTIONS:
-   -id <snapshot id>     copy snapshots with the specified id instead of all snapshot ids
-   -r <revision> [+]     copy snapshots with the specified revisions
-   -from <storage name>  copy snapshots from the specified storage
-   -to <storage name>    copy snapshots to the specified storage
+   -id <snapshot id>            copy snapshots with the specified id instead of all snapshot ids
+   -r <revision> [+]            copy snapshots with the specified revisions
+   -from <storage name>         copy snapshots from the specified storage
+   -to <storage name>           copy snapshots to the specified storage
+   -download-limit-rate <kB/s>  the maximum download rate (in kilobytes/sec)
+   -upload-limit-rate <kB/s>    the maximum upload rate (in kilobytes/sec)
+   -threads <n>                 number of downloading threads
+
 ```
 
 The *copy* command copies snapshots from one storage to another storage.  They must be copy-compatible, i.e., some configuration parameters must be the same.  One storage must be initialized with the `-copy` option provided by the *add* command.
