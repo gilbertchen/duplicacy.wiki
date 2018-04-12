@@ -55,64 +55,127 @@ Some examples of regular expression filters are shown below:
 ```
 # always include sqlite databases
 i:\.sqlite$
+```
 
+```
 # exclude sqlite temp files
 e:\.sqlite-.*$
+```
 
+```
 # exclude temporary file names
 e:.*/?~.*$
+```
 
+```
 # exclude common file types (case insensitive)
 e:(?i)\.(bak|mp4|mkv|o|obj|old|tmp)$
+```
 
+```
 # exclude lotus notes full text directories
 e:\.ft/.*$
+```
 
+```
 # exclude any cache files/directories with cache in the name (case insensitive)
 e:(?i).*cache.*
+```
 
+```
 # exclude lightroom previews
 e:(?i).* Previews\.lrdata/.*$
+```
 
+```
 # exclude Qt source
 e:(?i)develop/qt[0-9]/.*$
+```
 
+```
 # exclude any git stuff
 e:\.git/.*$
+```
 
+```
 # exclude cisco anyconnect log files: matches .cisco/log/* or .cisco/vpn/log/*, etc
 e:\.cisco/.*/?log/.*$
+```
 
+```
 # exclude trash bin stuff
 e:\.Trash/.*$
+```
 
+```
 # exclude old firefox stuff
 e:Old Firefox Data/.*$
+```
 
+```
 # exclude dirx stuff: excludes Documents/dir0/*, Documents/dir1/*, ...
 e:Documents/dir[0-9]*/.*$
+```
 
+```
 # exclude downloads
 e:Downloads/.*$
+```
 
+```
 # exclude duplicacy test stuff
 e:DUPLICACY_TEST_ZONE/.*$
+```
 
+```
 # exclude lotus notes stuff
 e:Library/Application Support/IBM Notes Data/.*$
+```
 
+```
 # exclude mobile backup stuff
 e:Library/Application Support/MobileSync/Backup/.*$
+```
 
+```
 # exclude movies
 e:Movies/.*$
+```
 
+```
 # exclude itunes stuff
 e:Music/iTunes/iTunes Media/.*$
+```
 
+```
 # include everything else
 i:.*
 ```
+
+```
+# include Firefox profile but nothing else from Mozilla
+i:(?i)/AppData/[^/]+/Mozilla/$
+i:(?i)/AppData/[^/]+/Mozilla/Firefox/
+e:(?i)/AppData/[^/]+/Mozilla/
+```
+
+Explanation of the regex above:
+- `/[^/]+/`: has the purpose of assuring that there is exactly 1 folder between `AppData` and `Mozilla`
+- we need to include 
+    - the `Mozilla` folder, but nothing it contains (therefore the `$`)
+    - the `Firefox` folder, and everything it contains
+    - exclude everything in the `Mozilla` folder which is not contained in the rules above
+    - (important) put the `$` include rule(s) for each folder we want to include up to the actual folder where we take everything, (check Google Chrome profile below). (note: someone please explain this better)
+
+```
+# include Google Chrome profile but nothing else from Google
+# note that we include the whole profile, because we are unsure how many "users" are added beside the "Default" profile
+i:(?i)/AppData/[^/]+/Google/$
+i:(?i)/AppData/[^/]+/Google/Chrome/$
+i:(?i)/AppData/[^/]+/Google/Chrome/User Data/
+e:(?i)/AppData/[^/]+/Google/
+```
+
 As seen in the examples above, you may add comments to your filters file by starting the line with a "#" as the first character of the line.
 The entire comment line will be ignored and can be used to document the meaning of your include/exclude wildcard and regular expression filters. Completely blank lines are
 also ignored and may be used to make your filters list more readable.
