@@ -12,7 +12,7 @@ OPTIONS:
    -to <storage name>           copy snapshots to the specified storage
    -download-limit-rate <kB/s>  the maximum download rate (in kilobytes/sec)
    -upload-limit-rate <kB/s>    the maximum upload rate (in kilobytes/sec)
-   -threads <n>                 number of downloading threads
+   -threads <n>                 number of uploading threads
 
 ```
 
