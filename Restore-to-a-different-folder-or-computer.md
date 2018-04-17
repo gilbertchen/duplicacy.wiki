@@ -1,6 +1,6 @@
 We've briefly explained how to restore a backup to a different folder or computer in the [[Quick Start]] page, but this topic is so important that it deserves its own page.
 
-Support you've set up a repository with the repository id `backup1` and run the first backup:
+Suppose you've set up a repository with the repository id `backup1` and run the first backup:
 ```
 cd path/to/repository1
 duplicacy init backup1 sftp://user@192.168.1.100/path/to/storage
