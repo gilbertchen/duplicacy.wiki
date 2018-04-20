@@ -29,11 +29,27 @@ to
 
 # Build from a fork
 
-If you fork the repository `github.com/gilbertchen/duplicacy` and clone the fork locally as `github.com/yourusername/duplicacy`, please remember that `duplicacy/duplicacy_main.go` still imports from `github.com/gilbertchen/duplicacy/src`, so any changes you make under `github.com/yourusername/duplicacy/src` will have no effect when building the executable.  Therefore, the recommended way is to clone your fork into the original namespace:
+If you fork the repository `github.com/gilbertchen/duplicacy` and clone the fork locally as `github.com/yourusername/duplicacy`,
+please remember that `duplicacy/duplicacy_main.go` still imports from `github.com/gilbertchen/duplicacy/src`,
+so any changes you make under `github.com/yourusername/duplicacy/src` will have no effect when building the executable.
+
+Therefore, the recommended way is to clone your fork into the original namespace:
 
 ```
 git clone https://github.com/yourusername/duplicacy $GOPATH/src/github.com/gilbertchen/duplicacy
 ```
+
+There is one other option when working with a fork which is explained fully [here](http://blog.campoy.cat/2014/03/github-and-go-forking-pull-requests-and.html).
+The short version is:
+
+1. Make a normal github fork of duplicacy (so that you have `github.com/you/duplicacy`)
+2. Clone original duplicacy: `go get github.com/gilbertchen/duplicacy`, and **not** your fork
+3. Add a remote to your fork in the cloned repository `git remote add fork https://github.com/you/duplicacy`
+4. Instead of committing/pushing to `origin` (which is the original `gilbertchen/duplicacy`), now you use `fork` (which is the original `you/duplicacy`).
+
+In this way, it is also very easy to test other people's code: just add a new remote to `$GOPATH/src/github.com/gilbertchen/duplicacy` (the original duplicacy) like you did in step 3. But just change the name `fork` to something else.
+
+Note about the second method: there is no clone of `github.com/you/duplicacy` therefore there shouldn't exist on your disk any folder `$GOPATH/src/github.com/you/duplicacy` .
 
 # Cross compile
 
