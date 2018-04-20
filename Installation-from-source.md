@@ -33,23 +33,31 @@ If you fork the repository `github.com/gilbertchen/duplicacy` and clone the fork
 please remember that `duplicacy/duplicacy_main.go` still imports from `github.com/gilbertchen/duplicacy/src`,
 so any changes you make under `github.com/yourusername/duplicacy/src` will have no effect when building the executable.
 
+###### Option 1
+
 Therefore, the recommended way is to clone your fork into the original namespace:
 
 ```
 git clone https://github.com/yourusername/duplicacy $GOPATH/src/github.com/gilbertchen/duplicacy
 ```
 
+###### Option 2
+
 There is one other option when working with a fork which is explained fully [here](http://blog.campoy.cat/2014/03/github-and-go-forking-pull-requests-and.html).
 The short version is:
 
-1. Make a normal github fork of duplicacy (so that you have `github.com/you/duplicacy`)
-2. Clone original duplicacy: `go get github.com/gilbertchen/duplicacy`, and **not** your fork
-3. Add a remote to your fork in the cloned repository `git remote add fork https://github.com/you/duplicacy`
-4. Instead of committing/pushing to `origin` (which is the original `gilbertchen/duplicacy`), now you use `fork` (which is the original `you/duplicacy`).
+1. Make a normal github fork of duplicacy (so that you have `github.com/you/duplicacy`);
+2. Clone original duplicacy: `go get github.com/gilbertchen/duplicacy`, and **not** your fork;
+    - The repository is locally @ `cd $GOPATH/src/github.com/gilbertchen/duplicacy`;
+3. Add a remote to _your fork_ in the cloned repository `git remote add fork https://github.com/you/duplicacy` noted above;
+4. Instead of committing/pushing to `origin` (which is the original `github.com/gilbertchen/duplicacy`), 
+    now you use `fork` (which is your github repository `github.com/you/duplicacy`).
 
-In this way, it is also very easy to test other people's code: just add a new remote to `$GOPATH/src/github.com/gilbertchen/duplicacy` (the original duplicacy) like you did in step 3. But just change the name `fork` to something else.
+In this way, it is also very easy to test other people's code: just add a new remote to `$GOPATH/src/github.com/gilbertchen/duplicacy` 
+(the original duplicacy clone) like you did in step 3. But just change the name `fork` to something else.
 
-Note about the second method: there is no clone of `github.com/you/duplicacy` therefore there shouldn't exist on your disk any folder `$GOPATH/src/github.com/you/duplicacy` .
+Note about the second method: there is no clone of `github.com/you/duplicacy` therefore there shouldn't exist on your disk any folder 
+`$GOPATH/src/github.com/you/duplicacy`.
 
 # Cross compile
 
