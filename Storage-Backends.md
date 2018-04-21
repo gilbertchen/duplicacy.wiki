@@ -60,7 +60,8 @@ Storage URL:  s3c://region@host/bucket/path/to/storage
 <details>  <summary>Wasabi</summary>
 
 ```
-Storage URL: wasabi://region@s3.wasabisys.com/bucket/path
+Storage URL: s3://region@s3.wasabisys.com/bucket/path (2.1.0 or older)
+Storage URL: wasabi://region@s3.wasabisys.com/bucket/path (latest on master branch)
 ```
 Where `region` is the storage region (currently only `us-east-1`), `bucket` is the name of the bucket and `path` is the path to the top of the Duplicacy storage within the bucket.
 
