@@ -10,3 +10,6 @@ Since there are multiple use cases for Duplicacy on multiple operating systems, 
 
 * [duplicacy-autobackup](https://github.com/christophetd/duplicacy-autobackup) contributed by [@christophetd](https://github.com/christophetd)
     * Painless automated backups to multiple storage providers with Docker and duplicacy. 
+
+* [duplicacy-script](https://github.com/mattjm/duplicacy-script) contributed by [@mattjm](https://github.com/mattjm)
+    * Getting Started guide for Windows with brief explanations of command line options, basic Powershell script for local and remote backups, and a filter file specifically targeted for Windows user profiles.  
