@@ -4,7 +4,7 @@ Duplicacy offers two different methods for providing include/exclude filters, wi
 
 All paths are relative to the repository (the folder you execute duplicacy from), without a leading "/". As the upmost folder on Windows is a drive, this means drive letters are not part of the path of a pattern. The path separator is always a "/", even on Windows. Paths are case sensitive.
 
-1. Wildcard Matching
+## 1. Wildcard Matching
 
 An include pattern starts with "+", and an exclude pattern starts with "-".  Patterns may contain wildcard characters "\*" which matches a path string of any length, and "?" matches
 a single character.  Note that both "\*" and "?" will match any character including the path separator "/".
@@ -36,7 +36,7 @@ The following pattern list includes only files under the directory foo/ but not 
 -*
 ```
 
-2. Regular Expression Matching
+## 2. Regular Expression Matching
 
 An include pattern starts with "i:", and exclude pattern starts with "e:". The part of the filter after the include/exclude prefix must be a valid regular expression. The
 regular expression syntax is the same general syntax used by Perl, Python, and other languages.
