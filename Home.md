@@ -34,6 +34,7 @@ Use Cases
 * [[Restore to a different folder or computer]]
 * [[Back up to multiple storages]]
 * [[Multiple repositories with different accounts of the same cloud storage service]]
+* [[Move .duplicacy folder and enable backup of multiple drives at once on Windows]]
 
 Design and Implementation
 * [[Lock-Free Deduplication]]
