@@ -8,6 +8,9 @@ Since there are multiple use cases for Duplicacy on multiple operating systems, 
 * [`filters` file template](https://github.com/TheBestPessimist/duplicacy-utils) contributed by [@TheBestPessimist](https://github.com/TheBestPessimist).
     * One ignore file both for Windows and MacOS.
 
+* [duplicacy-util](https://github.com/jeffaco/duplicacy-util) contributed by [@jeffaco](https://github.com/jeffaco).
+    * Cross platform utility to run `duplicacy` regardless of platform. Tested on Windows, Mac OS/X, and Linux.
+
 * [duplicacy-autobackup](https://github.com/christophetd/duplicacy-autobackup) contributed by [@christophetd](https://github.com/christophetd)
     * Painless automated backups to multiple storage providers with Docker and duplicacy. 
 
