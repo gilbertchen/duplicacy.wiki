@@ -9,7 +9,7 @@ Since there are multiple use cases for Duplicacy on multiple operating systems, 
     * One ignore file both for Windows and MacOS.
 
 * [duplicacy-util](https://github.com/jeffaco/duplicacy-util) contributed by [@jeffaco](https://github.com/jeffaco).
-    * Cross platform utility to run `duplicacy` regardless of platform. Tested on Windows, Mac OS/X, and Linux.
+    * Cross platform utility to run `duplicacy` regardless of platform. Tested on Windows, Mac OS/X, and Linux. Should run on any platform supported by `duplicacy` itself, as both were written in Go.
 
 * [duplicacy-autobackup](https://github.com/christophetd/duplicacy-autobackup) contributed by [@christophetd](https://github.com/christophetd)
     * Painless automated backups to multiple storage providers with Docker and duplicacy. 
