@@ -36,6 +36,13 @@ The following pattern list includes only files under the directory foo/ but not 
 -*
 ```
 
+To include a directory while excluding all files under that directory, use these patterns:
+
+```
++cache/
+-cache/?*
+```
+
 ## 2. Regular Expression Matching
 
 An include pattern starts with "i:", and exclude pattern starts with "e:". The part of the filter after the include/exclude prefix must be a valid regular expression. The
