@@ -1,6 +1,6 @@
 Welcome to the duplicacy wiki!
 
-[[Installation from source]]
+[[Installation]]
 
 [[Quick Start]]
 
