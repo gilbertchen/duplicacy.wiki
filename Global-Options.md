@@ -19,6 +19,6 @@ The `-stack` option is used to dump the stack trace when an error occurs to help
 
 The `no-script` option will stop [[Pre Command and Post Command Scripts]] from running.  This is usually used to avoid an infinite loop of command execution.
 
-The `-background` option will instruct Duplicacy not to ask for interactive password input.  As a result, Duplicacy will read all credentials only from keychain/keyring or the environment variables.  If a credential can't be found, an error will be reported.
+The `-background` option will instruct Duplicacy not to ask for interactive password input.  As a result, Duplicacy will read all credentials only from keychain/keyring or the environment variables.  If a credential can't be found, an error will be reported. This options should is useful only for duplicacy GUI and therefore should never be used by duplicacy CLI!
 
 With the `-profile` option, you can open `http://address:port/debug/pprof/` in a browser to profile a running Duplicacy instance.  Please refer to https://golang.org/pkg/net/http/pprof/ for instructions.
