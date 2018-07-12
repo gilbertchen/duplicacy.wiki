@@ -67,7 +67,7 @@ Now add a second storage location for the Backblaze B2 bucket:
 
 `[root@mycomputer data]# duplicacy add -e backblaze_b2_data  data_backup  b2://MY-B2-BUCKET-NAME`  
 
-(Consider also adding the ‘-copy’ option to make the B2 and local backups copy-compatible; they will likely need to use the same encryption password in this situation.)
+(Consider also adding the ‘-copy’ option to make the B2 and local backups copy-compatible.)
 
 Now enter the B2 account ID, application key, and encryption password when prompted:
 
