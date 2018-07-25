@@ -5,7 +5,7 @@ $ cd path/to/your/repository
 $ duplicacy init mywork sftp://user@192.168.1.100/path/to/storage
 ```
 
-This *init* command connects the repository with the remote storage at 192.168.1.100 via SFTP.  It will initialize the remote storage if this has not been done before.  It also assigns the repository id *mywork* to the repository.  This repository id is used to uniquely identify this repository if there are other repositories that also back up to the same storage.
+This *init* command connects the repository with the remote storage at 192.168.1.100 via SFTP.  It will initialize the remote storage if this has not been done before (create the required duplicacy config files and folders), but it requires that the folder already exists on the storage (duplicacy will not create it).  It also assigns the repository id *mywork* to the repository.  This repository id is used to uniquely identify this repository if there are other repositories that also back up to the same storage.
 
 You can now create backups of the repository by invoking the *backup* command.  The first backup may take a while depending on the size of the repository and the upload bandwidth.  Subsequent backups will be much faster, as only new or modified files will be uploaded.  Each backup is identified by the repository id and an increasing revision number starting from 1.
 
