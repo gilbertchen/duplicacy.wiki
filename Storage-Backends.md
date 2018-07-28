@@ -1,4 +1,4 @@
-Duplicacy currently supports local file storage, SFTP, and many cloud storage providers.
+Duplicacy currently supports local file storage, SFTP, WebDav and many cloud storage providers.
 
 <details> <summary>Local disk</summary>
 
@@ -206,5 +206,14 @@ The following is the list of parameters accepted by the query string:
 * trust_id
 
 This backend is implemented using https://github.com/ncw/swift.
+
+</details>
+
+<details> <summary>WebDav</summary>
+
+```
+Storage URL:  webdav://username@server/path/to/storage (path relative to the home directory)
+              webdav://username@server//path/to/storage (absolute path)
+```
 
 </details>
