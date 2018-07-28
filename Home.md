@@ -21,6 +21,7 @@ User Guide
     * [[add]]
     * [[set]]
     * [[copy]]
+    * [[benchmark]]
 * [[Global Options]]
 * [[Exit Codes]]
 * [[Include/Exclude Patterns]]
