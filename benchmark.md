@@ -1,5 +1,5 @@
 ```
-NAME:
+SYNOPSIS:
    duplicacy benchmark - Run a set of benchmarks to test download and upload speeds
 
 USAGE:
