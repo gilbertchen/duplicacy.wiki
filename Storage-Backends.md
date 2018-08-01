@@ -60,10 +60,17 @@ Storage URL:  s3c://region@host/bucket/path/to/storage
 <details>  <summary>Wasabi</summary>
 
 ```
-Storage URL: s3://region@s3.wasabisys.com/bucket/path (2.1.0 or older)
-Storage URL: wasabi://region@s3.wasabisys.com/bucket/path (latest on master branch)
+
+Storage URL: (latest on master branch)
+             wasabi://region@s3.wasabisys.com/bucket/path 
+             wasabi://us-east-1@s3.wasabisys.com/bucket/path (us-east-1 region)
+             wasabi://us-west-1@s3.us-west-1.wasabisys.com/bucket/path (us-west-1 region)
+
+Storage URL: (2.1.0 or older)
+             s3://region@s3.wasabisys.com/bucket/path
+
 ```
-Where `region` is the storage region (currently only `us-east-1`), `bucket` is the name of the bucket and `path` is the path to the top of the Duplicacy storage within the bucket.
+Where `region` is the storage region, `bucket` is the name of the bucket and `path` is the path to the top of the Duplicacy storage within the bucket. Note that `us-west-1` additionally has the `region` in the host name but `us-east-1` does not.
 
 
 [Wasabi](https://wasabi.com) is a relatively new cloud storage service providing a S3-compatible API.  It is well-suited for storing backups, because it is much cheaper than Amazon S3 with a storage cost of $0.0049/GB/month (see note below), and no additional charges on API calls and download bandwidth.
