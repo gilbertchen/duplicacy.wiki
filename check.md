@@ -15,7 +15,7 @@ OPTIONS:
    -files                   verify the integrity of every file
    -stats                   show deduplication statistics (imply -all and all revisions)
    -tabular                 show tabular usage and deduplication statistics (imply -stats, -all, and all revisions)
-   -storage <storage name>  retrieve snapshots from the specified storage```
+   -storage <storage name>  retrieve snapshots from the specified storage
 ```
 The *check* command checks, for each specified snapshot, that all referenced chunks exist in the storage.
 
