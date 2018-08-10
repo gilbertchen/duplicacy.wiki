@@ -24,6 +24,6 @@ If `-files` is specified, for each snapshot to be listed, this command will also
 
 If `-chunks` is specified, the command will also print out every chunk the snapshot references.
 
-The `-reset-password` option is used to reset stored passwords and to allow passwords to be entered again.  Please refer to the [[Managing Passwords]] section for more information.
+The `-reset-passwords` option is used to reset stored passwords and to allow passwords to be entered again.  Please refer to the [[Managing Passwords]] section for more information.
 
 When the repository can have multiple storages (added by the *add* command), you can specify the storage to list by specifying the storage name.
