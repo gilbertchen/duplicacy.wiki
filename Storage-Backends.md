@@ -140,7 +140,7 @@ You'll need to input the access key once prompted.
 <details> <summary>Backblaze B2</summary>
 
 ```
-Storage URL: b2://bucket
+Storage URL: b2://bucketname
 ```
 
 You'll need to input the account id and application key.
