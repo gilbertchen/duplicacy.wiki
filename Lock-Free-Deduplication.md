@@ -59,3 +59,6 @@ Therefore, if a backup procedure references a chunk before the chunk is marked a
 delete the chunk until it sees that backup procedure finishes (as indicated by the appearance of a new snapshot file uploaded to the storage).  This ensures that scenarios depicted in Figure 2 will never happen.
 
 [[https://github.com/gilbertchen/duplicacy-beta/blob/master/images/fossil_collection_2.png|alt="Reference before Rename"]]
+
+This wiki is also found on the [Duplicacy Forum](https://forum.duplicacy.com).
+Please also modify the post in the forum when you edit this wiki: https://forum.duplicacy.com/t/lock-free-deduplication-algorithm/1093
