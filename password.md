@@ -27,7 +27,6 @@ The `password` command requires no arguments, changing a password is an _interac
 
 You can specify the storage to change the password for when working with multiple storages.
 
----
 ### `-iterations <i>`
 
 The `-iterations` option specifies how many iterations are used to generate the key that encrypts the `config` file from the storage password.
