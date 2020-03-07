@@ -38,8 +38,6 @@ Use Cases
 * [[Back up to multiple storages]]
 * [[Multiple repositories with different accounts of the same cloud storage service]]
 * [[Move .duplicacy folder]]
-* [Monitor Duplicacy for Errors etc](https://forum.duplicacy.com/tags/monitoring)
-* [Schedule Duplicacy to run at certain times](https://forum.duplicacy.com/tags/schedule)
 * [Monitor backups status using healthchecks.io](https://forum.duplicacy.com/t/monitor-backups-status-windows-cli/2263)
 
 Design and Implementation
