@@ -48,8 +48,6 @@ The average size of a chunk.
 duplicacy add -c 4M             # the average chunk size is 4MB
 ```
 
----
-
 ### `-max-chunk-size, -max <size>`
 
 The maximum size of a chunk.
@@ -59,8 +57,6 @@ The maximum size of a chunk.
 ```
 duplicacy add -max 16M             # the maximum chunk size is 16MB
 ```
-
----
 
 ### `-min-chunk-size, -min <size>`
 
@@ -72,13 +68,9 @@ The minimum size of a chunk.
 duplicacy add -min 1M             # the minimumchunk size is 1MB
 ```
 
----
-
 ### `-iterations <i>`
 
 The `-iterations` option specifies how many iterations are used to generate the key that encrypts the `config` file from the storage password.
-
----
 
 ### `-copy <storage name>`
 
@@ -87,8 +79,6 @@ The `-copy` option is required if later you want to [copy](https://forum.duplica
 Two different storage are copy-compatible if they have the same `chunk size`, the same `maximum chunk size`, the same `minimum chunk size`, the same `chunk seed` (used in calculating the rolling hash in the variable-size chunks algorithm), and the same `hash key`.
 
 If the `-copy` option is specified, these parameters will be copied from the existing storage rather than from the command line.
-
----
 
 ### `-bit-identical`
 
@@ -108,8 +98,6 @@ This means of course, that the added storage can have a different password from 
 ### `-repository <path>`
 
 There's a huge discussion about this option here: https://forum.duplicacy.com/t/repository-init-and-add-options/1195/
-
----
 
 # Notes
 
