@@ -37,8 +37,11 @@ You can assign a tag to this snapshot so that later you can refer to it by tag i
 duplicacy backup -t some_revisions_are_more_special_and_have_this_tag
 ```
 ---
+
 ### `-stats`
+
 If the `-stats` option is specified, statistical information such as transfer speed and the number of chunks uploaded or skipped will be displayed throughout the backup process.
+
 ---
 ### `-threads <n>`
 This option is used to specify more than one thread to upload chunks. This is generally useful to increase upload speed.
@@ -46,6 +49,7 @@ This option is used to specify more than one thread to upload chunks. This is ge
 :point_up: Reading the repository is always done using only 1 thread, since even a normal HDD can have read speeds of 50MB per second or more, which is more than most storage providers offer for upload per user.
 ##### Example
 ```duplicacy backup -threads 10       # use 10 threads for the upload process```
+
 ---
 ### `-limit-rate <kB/s>`
 The `-limit-rate` option sets a cap on the maximum upload rate.
@@ -58,16 +62,19 @@ duplicacy backup -threads 10 -limit-rate 650        # maximum total upload speed
 ---
 ### `-dry-run`
 This option is used to test what changes the backup command would have done. It is guaranteed not to make any changes on the storage.
+
 ##### Example:
 After running this nothing will be modified in the storage, but duplicacy will show all output just like a normal backup:
 ```duplicacy backup -dry-run```
 or
 ```duplicacy backup -dry-run -threads 500 -vss -stats```
+
 ---
 ### `-vss`, `-vss-timeout <timeout>`
 The `-vss` option works on Windows and on MacOS (APFS format only) but not on linux.
 It is used to turn on the Volume Shadow Copy (Windows) or AFPS snapshot (MacOS) services such that files opened by other processes with exclusive locks can be read as usual.
 The `-vss-timeout` option changes the grace period in which duplicacy will wait for the system to enable or disable the `vss`. The minimum is 60 seconds. This option should be used only with `-vss`.
+
 ##### Example
 ```
 duplicacy backup -vss
@@ -76,6 +83,7 @@ duplicacy backup -vss -vss-timeout 200            # wait 200 seconds instead of 
 ---
 ### `-storage <storage name>`
 When the repository can have multiple storage destinations (added by the [add](https://forum.duplicacy.com/t/add-command-details/1074) command), you can select the storage to back up to by giving a storage name.
+
 ##### Example
 ```
 duplicacy backup -storage backblaze_b2_storage      # backup to storage backblaze_b2_storage instead of the default one
