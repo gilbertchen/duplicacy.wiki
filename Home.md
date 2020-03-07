@@ -31,7 +31,7 @@ Advanced Usage
 * [[Pre-Command and Post-Command Scripts]]
 * [[Chunk Size]]
 * [[Missing Chunks]]
-* [[RSA encryption]]]
+* [[RSA encryption]]
 
 Use Cases
 * [[Restore to a different folder or computer]]
