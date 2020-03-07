@@ -34,8 +34,3 @@ The `-limit-rate` option sets a cap on the maximum download rate.
 When the repository can have multiple storages (added by the *add* command), you can select the storage to restore from by specifying the storage name.
 
 Unlike the *backup* procedure that reading the include/exclude patterns from a file, the *restore* procedure reads them from the command line.  If the patterns can cause confusion to the command line argument parser, `--` should be prepended to the patterns.  Please refer to the [[Include/Exclude Patterns]] section for how to specify patterns.
-# Example
-##### Restore the folder `C__Users_link\crist\Documents\StarCraft II\`
-```
-duplicacy.exe restore -r 113 "C__Users_link\crist\Documents\StarCraft II\*"
-```
