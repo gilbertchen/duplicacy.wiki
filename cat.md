@@ -26,18 +26,15 @@ duplicacy cat [command options] [<file>]
 # Options
 
 
----
 ### `-id <snapshot id>`
 
 You can specify a different snapshot id rather than the default id.
 
----
 ### `-r <revision>`
 
 By default the latest revision is selected.
 If `-r` is specified, then that revision is selected instead.
 
----
 ### `-storage <storage name>`
 
 You can use the `-storage` option to select a different storage other than the default one.
