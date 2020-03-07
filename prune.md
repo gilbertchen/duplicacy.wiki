@@ -156,8 +156,6 @@ Prune revisions from the specified storage instead of the default one.
 duplicacy prune -storage google-drive
 ```
 
-
----
 ### `-threads <n>`
 
 This option is used to specify more than one thread to prune chunks. This is generally useful to increase pruning speed.
@@ -184,10 +182,6 @@ The design of :d: however was based on the assumption that only one instance wou
 It also is a bit wasting the resources to have a prune command working on one repository id only, since it still needs to download all backups for all other repository ids in order to decide which chunks are to be deleted.
 
 Finally, in theory race conditions can happen when two instances try to operate on the same chunk at the same time, but in practice it may never happen especially if the prune command runs after the backup so they will start at random times.
-
-### Cache folder is is extremely big! :scream: 
-
-Please read https://forum.duplicacy.com/t/cache-folder-is-is-extremely-big/2118.
 
 ### :bulb: Pruning is logged
 All prune actions are logged by default locally, on the machine where the prune command is executed, under `.duplicacy/logs`. The prune logs are named similarly to `prune-log-20171230-142510`. 
