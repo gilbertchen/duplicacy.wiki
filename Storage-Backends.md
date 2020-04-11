@@ -17,6 +17,8 @@ Storage URL:  sftp://username@server/path/to/storage (path relative to the home 
 
 Login methods include password authentication and public key authentication. You can set up SSH agent forwarding which is also supported by Duplicacy.
 
+Public key authentication with signed certificate is also supported. That is, if the ssh private key file is `mykey`, Duplicacy will check if the signed certificate can be loaded from the file `mykey-cert.pub` under the same directory.
+
 **Note for Synology users**
 If the SFTP server is a Synology NAS, it is highly recommended to use the absolute path (the one with double slashes) in the storage url.  Otherwise, Synology's customized SFTP server may terminate the connections arbitrarily leading to frequent EOF errors.
 
@@ -152,20 +154,23 @@ Please note that if you back up multiple repositories to the same bucket, the [l
 <details> <summary>Google Drive</summary>
 
 ```
-Storage URL: gcd://path/to/storage
+Storage URL: gcd://path/to/storage (for My Drive)
+             gcd://shareddrive@path/to/storage (for Shared Drive)
 ```
 
 To use Google Drive as the storage, you first need to download a token file from https://duplicacy.com/gcd_start by authorizing Duplicacy to access your Google Drive, and then enter the path to this token file to Duplicacy when prompted.
 
+Alternatively, you can [download](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts) a service account credential file which can be supplied to Duplicacy as a token file to access Google Drive.
 </details>
 
 <details> <summary>Microsoft OneDrive</summary>
 
 ```
-Storage URL: one://path/to/storage
+Storage URL: one://path/to/storage (for OneDrive Personal)
+             odb://path/to/storage (for OneDrive Business)
 ```
 
-To use Microsoft OneDrive as the storage, you first need to download a token file from https://duplicacy.com/one_start by authorizing Duplicacy to access your OneDrive, and then enter the path to this token file to Duplicacy when prompted.
+To use Microsoft OneDrive as the storage, you first need to download a token file from https://duplicacy.com/one_start or https://duplicacy.com/odb_start by authorizing Duplicacy to access your OneDrive, and then enter the path to this token file to Duplicacy when prompted.
 
 </details>
 
