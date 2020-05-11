@@ -160,7 +160,8 @@ Storage URL: gcd://path/to/storage (for My Drive)
 
 To use Google Drive as the storage, you first need to download a token file from https://duplicacy.com/gcd_start by authorizing Duplicacy to access your Google Drive, and then enter the path to this token file to Duplicacy when prompted.
 
-Alternatively, you can [download](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts) a service account credential file which can be supplied to Duplicacy as a token file to access Google Drive.
+Alternatively, you can [download](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts) a service account credential file which can be supplied to Duplicacy as a token file to access Google Drive.  You'll also need to add the email address of the service account to the share list of the storage directory, because by default the service account can't access any directories/files in Google Drive.
+
 </details>
 
 <details> <summary>Microsoft OneDrive</summary>
