@@ -40,7 +40,7 @@ or: duplicacy set -storage mybackupstorage -key b2_id -value 6fdd6eeeefff
 
 or: duplicacy set -key b2_id -value "passphrase with spaces"
 
-#For token file of some providers (OneDrive etc), the -value should be the path of the token file
+For token file of some providers (OneDrive etc), the -value should be the path of the token file
 Example: duplicacy set -key one_token -value .duplicacy/onedrive_token.json
 
 # Changing passwords
