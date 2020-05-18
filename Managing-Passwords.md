@@ -17,7 +17,8 @@ Duplicacy will attempt to retrieve in three ways the storage password and the st
 | Azure Access Key | DUPLICACY_AZURE_KEY | DUPLICACY_&lt;STORAGENAME&gt;_AZURE_KEY | azure_key |
 | Google Drive Token File | DUPLICACY_GCD_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_GCD_TOKEN | gcd_token |
 | Google Cloud Storage Token File | DUPLICACY_GCS_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_GCS_TOKEN | gcs_token |
-| Microsoft OneDrive Token File | DUPLICACY_ONE_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_ONE_TOKEN | one_token |
+| Microsoft OneDrive Personal Token File | DUPLICACY_ONE_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_ONE_TOKEN | one_token |
+| Microsoft OneDrive Business Token File | DUPLICACY_ODB_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_ODB_TOKEN | odb_token |
 | Hubic Token File | DUPLICACY_HUBIC_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_HUBIC_TOKEN | hubic_token |
 | Wasabi Key | DUPLICACY_WASABI_KEY | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_KEY | wasabi_key |
 | Wasabi Secret | DUPLICACY_WASABI_SECRET | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_SECRET | wasabi_secret |
@@ -38,6 +39,9 @@ Example: duplicacy set -key b2_id -value 6fdd6eeeefff
 or: duplicacy set -storage mybackupstorage -key b2_id -value 6fdd6eeeefff
 
 or: duplicacy set -key b2_id -value "passphrase with spaces"
+
+#For token file of some providers (OneDrive etc), the -value should be the path of the token file
+Example: duplicacy set -key one_token -value .duplicacy/onedrive_token.json
 
 # Changing passwords
 To change passwords that have been stored in the keychain/keyring, use the [`list`](https://github.com/gilbertchen/duplicacy/wiki/list) command with the `-reset-passwords` option.
