@@ -230,3 +230,12 @@ Storage URL:  webdav://username@server/path/to/storage (path relative to the hom
 ```
 
 </details>
+
+<details> <summary>File Fabric by Storage Made Easy </summary>
+
+```
+Storage URL:  fabric://username@storagemadeeasy.com/path/to/storage
+              fabric://username@eu.storagemadeeasy.com/path/to/storage
+```
+
+</details>
