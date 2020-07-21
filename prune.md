@@ -26,7 +26,7 @@ OPTIONS:
    -collect-only                identify and collect fossils, but don't delete fossils previously collected
    -ignore <id> [+]             ignore revisions with the specified snapshot ID when deciding if fossils can be deleted
    -storage <storage name>      prune revisions from the specified storage
-   -threads <n>			        number of threads used to prune unreferenced chunks
+   -threads <n>                 number of threads used to prune unreferenced chunks
 ```
 
 # Usage
