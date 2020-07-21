@@ -6,17 +6,21 @@ USAGE:
    duplicacy check [command options]
 
 OPTIONS:
-   -all, -a                 check snapshots with any id
-   -id <snapshot id>        check snapshots with the specified id rather than the default one
-   -r <revision> [+]        the revision number of the snapshot
-   -t <tag>                 check snapshots with the specified tag
-   -fossils                 search fossils if a chunk can't be found
-   -resurrect               turn referenced fossils back into chunks
-   -files                   verify the integrity of every file
-   -chunks                  verify the integrity of every chunk
-   -stats                   show deduplication statistics (imply -all and all revisions)
-   -tabular                 show tabular usage and deduplication statistics (imply -stats, -all, and all revisions)
-   -storage <storage name>  retrieve snapshots from the specified storage
+   -all, -a                       check snapshots with any id
+   -id <snapshot id>              check snapshots with the specified id rather than the default one
+   -r <revision> [+]              the revision number of the snapshot
+   -t <tag>                       check snapshots with the specified tag
+   -fossils                       search fossils if a chunk can't be found
+   -resurrect                     turn referenced fossils back into chunks
+   -files                         verify the integrity of every file
+   -chunks                        verify the integrity of every chunk
+   -stats                         show deduplication statistics (imply -all and all revisions)
+   -tabular                       show tabular usage and deduplication statistics (imply -stats, -all, and all revisions)
+   -storage <storage name>        retrieve snapshots from the specified storage
+   -key <private key>             the RSA private key to decrypt file chunks
+   -key-passphrase <passphrase>   the passphrase to decrypt the RSA private key
+   -threads <n>                   number of threads used to verify chunks
+
 ```
 The *check* command checks, for each specified snapshot, that all referenced chunks exist in the storage.
 
@@ -32,3 +36,7 @@ You can also verify the integrity of snapshots with the `-chunks` option. Unlike
 By default the *check* command does not find fossils. If the `-fossils` option is specified, it will find the fossil if the referenced chunk does not exist.  if the `-resurrect` option is specified, it will turn the fossil back into a chunk.
 
 When the repository can have multiple storages (added by the *add* command), you can specify the storage to check by specifying the storage name.
+
+The `-key` and `-key-passphrase` are needed if the storage is encrypted by an RSA key and if `-chunks` or `-files` are specified.
+
+With `-threads` you can use multiple threads to verify chunks when `-chunks` is present.
