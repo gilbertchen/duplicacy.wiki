@@ -15,6 +15,8 @@ OPTIONS:
    -id <snapshot id>            retrieve from the snapshot with the specified id
    -r <revision>                the revision number of the snapshot
    -storage <storage name>      retrieve the file from the specified storage
+   -key <private key>           the RSA private key to decrypt file chunks
+   -key-passphrase <passphrase> the passphrase to decrypt the RSA private key
 ```
 
 # Usage
@@ -39,6 +41,9 @@ If `-r` is specified, then that revision is selected instead.
 
 You can use the `-storage` option to select a different storage other than the default one.
 
+### `-key <private key>` and `-key-passphrase <passphrase>`
+
+If the storage is encrypted by an RSA public key, the corresponding private key is needed to print out the content of any file.
 
 # Notes
 
