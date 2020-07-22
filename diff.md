@@ -16,6 +16,8 @@ OPTIONS:
    -r <revision> [+]            the revision number of the snapshot
    -hash                        compute the hashes of on-disk files
    -storage <storage name>      retrieve files from the specified storage
+   -key <private key>           the RSA private key to decrypt file chunks
+   -key-passphrase <passphrase> the passphrase to decrypt the RSA private key
 ```
 
 # Usage
@@ -40,6 +42,9 @@ The `-hash` option can then instruct this command to compute the hash of the fil
 
 You can use the `-storage` option to select a different storage other than the default one.
 
+### `-key <private key>` and `-key-passphrase <passphrase>`
+
+If the storage is encrypted by an RSA public key, the corresponding private key is needed to diff a file.
 
 # Notes
 
