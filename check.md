@@ -37,6 +37,6 @@ By default the *check* command does not find fossils. If the `-fossils` option i
 
 When the repository can have multiple storages (added by the *add* command), you can specify the storage to check by specifying the storage name.
 
-The `-key` and `-key-passphrase` are needed if the storage is encrypted by an RSA key and if `-chunks` or `-files` are specified.
+The `-key` and `-key-passphrase` options are needed if the storage is encrypted by an RSA key and if `-chunks` or `-files` are specified.
 
 With `-threads` you can use multiple threads to verify chunks when `-chunks` is present.
