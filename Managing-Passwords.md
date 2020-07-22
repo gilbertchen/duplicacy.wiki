@@ -22,7 +22,8 @@ Duplicacy will attempt to retrieve in three ways the storage password and the st
 | Hubic Token File | DUPLICACY_HUBIC_TOKEN | DUPLICACY_&lt;STORAGENAME&gt;_HUBIC_TOKEN | hubic_token |
 | Wasabi Key | DUPLICACY_WASABI_KEY | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_KEY | wasabi_key |
 | Wasabi Secret | DUPLICACY_WASABI_SECRET | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_SECRET | wasabi_secret |
-| webdav password | DUPLICACY_WEBDAV_PASSWORD | DUPLICACY_&lt;STORAGENAME&gt;_WEBDAV_PASSWORD | webdav_password |
+| WebDAV password | DUPLICACY_WEBDAV_PASSWORD | DUPLICACY_&lt;STORAGENAME&gt;_WEBDAV_PASSWORD | webdav_password |
+| RSA key passphrase | DUPLICACY_RSA_PASSPHRASE | DUPLICACY_&lt;STORAGENAME&gt;_RSA_PASSPHRASE | rsa_passphrase |
 
 
 The passwords stored in the environment variable and the preference need to be in plaintext and thus are insecure and should be avoided whenever possible.
