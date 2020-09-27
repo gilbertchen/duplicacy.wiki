@@ -13,6 +13,7 @@ OPTIONS:
    -download-limit-rate <kB/s>  the maximum download rate (in kilobytes/sec)
    -upload-limit-rate <kB/s>    the maximum upload rate (in kilobytes/sec)
    -threads <n>                 number of uploading threads
+   -download-threads <n>        number of downloading threads
    -key <private key>           the RSA private key to decrypt file chunks
    -key-passphrase <passphrase> the passphrase to decrypt the RSA private key
 ```
