@@ -32,6 +32,7 @@ Advanced Usage
 * [[Chunk Size]]
 * [[Missing Chunks]]
 * [[RSA encryption]]
+* [[Erasure coding]]
 
 Use Cases
 * [[Restore to a different folder or computer]]
