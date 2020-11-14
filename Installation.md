@@ -1,7 +1,7 @@
 Duplicacy is written in Go.  If you have Go installed you can run the following command to build from the latest source:
 
 ```
-go get -u github.com/gilbertchen/duplicacy/...
+go get -v -u github.com/gilbertchen/duplicacy/...
 ```
 
 The executable named `duplicacy` will then be created under `$GOPATH/bin`.
