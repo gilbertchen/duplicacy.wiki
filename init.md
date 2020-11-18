@@ -19,7 +19,7 @@ OPTIONS:
 
 The *init* command first connects to the storage specified by the storage URL.  If the storage has been already  initialized before, it will download the storage configuration (stored in the file named *config*) and ignore the options provided in the command line.  Otherwise, it will create the configuration file from the options and upload the file.
 
-Duplicacy will not create the destination folder on the storage if the folder does not exists.
+Duplicacy will not create the destination folder on the storage if the folder does not exist.
 
 The initialized storage will then become the default storage for other commands if the `-storage` option is not specified for those commands.  This default storage actually has a name, *default*.
 
