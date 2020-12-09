@@ -22,7 +22,7 @@ The *init* command first connects to the storage specified by the storage URL.  
 
 Duplicacy will not create the destination folder on the storage if the folder does not exist.
 
-The initialized storage will then become the default storage for other commands if the `-storage` option is not specified for those commands.  This default storage actually has a name, *default*.
+The initialized storage will then become the default storage for other commands if the `-storage-name` option is not specified for those commands.  This default storage actually has a name, *default*.
 
 After that, it will prepare the current working directory as the repository to be backed up.  Under the hood, it will create a directory named *.duplicacy* in the repository and put a file named *preferences* that stores the snapshot id and encryption and storage options.
 
