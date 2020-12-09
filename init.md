@@ -15,6 +15,7 @@ OPTIONS:
    -storage-name <name>            assign a name to the storage
    -key <public key>               the RSA public key to encrypt file chunks
    -repository <path>              initialize a new repository at the specified path rather than the current working directory
+   -erasure-coding <data shards>:<parity shards> 	enable erasure coding to protect against storage corruption
 ```
 
 The *init* command first connects to the storage specified by the storage URL.  If the storage has been already  initialized before, it will download the storage configuration (stored in the file named *config*) and ignore the options provided in the command line.  Otherwise, it will create the configuration file from the options and upload the file.
@@ -42,3 +43,5 @@ The `-pref-dir` option is deprecated and the `-repository` option should be used
 The `-repository` option specifies how the repository root directory is defined in the preferences file. This may be specified as either an absolute or relative path. Relative paths are relative to the current working directory of Duplicacy at the time it is executed (when the preferences file is being parsed). This option allows for the possibility of the repository configuration files and the repository itself being maintained in separate file system locations.  When not specified, an empty repository path is written to the preferences file, causing Duplicacy to treat its current working directory as the repository root.
 
 The `-key` option enables [[RSA encryption]].
+
+The `-erasure-coding` option enables [[Erasure coding]].
