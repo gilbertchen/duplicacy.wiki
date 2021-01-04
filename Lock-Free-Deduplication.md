@@ -1,4 +1,6 @@
-The three elements of lock-free deduplication are:
+This is a quick overview of Lock-Free Deduplication.  For a comprehensive introduction, please refer to [our paper](https://ieeexplore.ieee.org/document/9310668) published by IEEE Transactions on Cloud Computing.
+
+The three elements of Lock-Free Deduplication are:
 
 * Use variable-size chunking algorithm to split files into chunks
 * Store each chunk in the storage using a file name derived from its hash, and rely on the file system API to manage chunks without using a centralized indexing database
