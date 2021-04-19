@@ -74,5 +74,5 @@ cd /path/to/folder1; duplicacy backup -storage gcd1
 
 #### To perform the backup of `folder2` use the command:
 ```
-cd /path/to/folder2; duplicacy backup -storage gcd1
+cd /path/to/folder2; duplicacy backup -storage gcd2
 ```
