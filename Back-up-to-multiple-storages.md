@@ -7,7 +7,7 @@ cd /path/to/repository
 duplicacy init repository_id onsite_storage_url
 ```
 
-You can add additional storage providers to this repository by running the [[add]]
+You can add additional storage providers to this repository by running the [[add]] command.
 The first argument to `add` is the name of the new storage that can be used by other commands (instead of the normal `default`).
 
 ```
