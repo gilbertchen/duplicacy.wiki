@@ -31,7 +31,7 @@ The revision number is a number assigned to the snapshot when it is being create
 
 By default the *check* command only verifies the existence of chunks.  To verify the full integrity of a snapshot, you should specify the `-files` option, which will download chunks and compute file hashes in memory, to make sure that all hashes match.
 
-You can also verify the integrity of snapshots with the `-chunks` option. Unlike the `-files` option, this option will download and check each chunk once.
+You can also verify the integrity of snapshots with the `-chunks` option. Unlike the `-files` option, this option will download and check each chunk once.  The list of verified chunks will be saved to `.duplicacy/cache/storage/verified_chunks` and chunks in this file will not be verified again in subsequent runs.  You can delete this file to force the *check* command to verify all chunks. 
 
 By default the *check* command does not find fossils. If the `-fossils` option is specified, it will find the fossil if the referenced chunk does not exist.  if the `-resurrect` option is specified, it will turn the fossil back into a chunk.
 
