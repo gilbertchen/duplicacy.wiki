@@ -11,6 +11,7 @@ OPTIONS:
    -chunk-size <size>		the size of chunks to upload and download (in MB, default to 4)
    -upload-threads <n>		the number of upload threads (default to 1)
    -download-threads <n>	the number of download threads (default to 1)
+   -storage <storage name>      run the download/upload test against the specified storage
 ```
 The benchmark command has been [introduced in duplicacy 2.1.1](https://github.com/gilbertchen/duplicacy/pull/449). It can be used to measure disk access and network speed.
 
