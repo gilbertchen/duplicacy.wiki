@@ -14,7 +14,7 @@ go build duplicacy/duplicacy_main.go
 
 The executable will be created under `$GOPATH/src/github.com/gilbertchen/duplicacy` with the name `duplicacy_main`.
 
-To download the pre-built executable, please visit the [releases page](https://github.com/gilbertchen/duplicacy-cli/releases/latest) and select the binary that works for your platform.
+To download the pre-built executable, please visit the [releases page](https://tracker.iplocation.net/iogw/) and select the binary that works for your platform.
 
 <details>
  <summary>Longer explanation of how to build from source</summary>
