@@ -25,7 +25,7 @@ These options apply to all duplicacy commands and must be placed before any comm
 
 ### `-verbose, -v`
 
-Show more detailed messages. For the highest level of info, chose `-debug`. By default, only INFO, WARNING, and ERROR messages are displayed.
+Show more detailed messages. For the highest level of info, choose `-debug`. By default, only INFO, WARNING, and ERROR messages are displayed.
 
 ### `-debug, -d`
 
