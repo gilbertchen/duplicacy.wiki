@@ -12,6 +12,7 @@ OPTIONS:
    -t <tag>                       check snapshots with the specified tag
    -fossils                       search fossils if a chunk can't be found
    -resurrect                     turn referenced fossils back into chunks
+   -rewrite                       rewrite chunks with recoverable corruption
    -files                         verify the integrity of every file
    -chunks                        verify the integrity of every chunk
    -stats                         show deduplication statistics (imply -all and all revisions)
@@ -34,6 +35,8 @@ By default the *check* command only verifies the existence of chunks.  To verify
 You can also verify the integrity of snapshots with the `-chunks` option. Unlike the `-files` option, this option will download and check each chunk once.  The list of verified chunks will be saved to `.duplicacy/cache/storage/verified_chunks` and chunks in this file will not be verified again in subsequent runs.  You can delete this file to force the *check* command to verify all chunks. 
 
 By default the *check* command does not find fossils. If the `-fossils` option is specified, it will find the fossil if the referenced chunk does not exist.  if the `-resurrect` option is specified, it will turn the fossil back into a chunk.
+
+The `-rewrite` option is to re-upload corrupted but recoverable chunks for storages with Erasure Coding enabled.
 
 When the repository can have multiple storages (added by the *add* command), you can specify the storage to check by specifying the storage name.
 
