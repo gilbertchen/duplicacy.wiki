@@ -193,7 +193,7 @@ Storage URL: storj://satellite/bucket/path
 ```
 
 This backend allows you to use Storj, a decentralized storage solution, which offers 150G of storage for free.  You can get the
-satellite address along with the api access key after requesting a key for API Access.
+satellite address along with the api access key after requesting a key for API Access on storj.io.
 
 </details>
 
