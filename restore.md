@@ -17,6 +17,7 @@ OPTIONS:
    -storage <storage name>       restore from the specified storage instead of the default one
    -key <private key>            the RSA private key to decrypt file chunks
    -key-passphrase <passphrase>  the passphrase to decrypt the RSA private key
+   -persist                      continue processing despite chunk errors or existing files (without -overwrite)
 ```
 
 The *restore* command restores the repository to a previous revision.  By default the restore procedure will treat files that have the same sizes and timestamps as those in the snapshot as unchanged files, but with the -hash option, every file will be fully scanned to make sure they are in fact unchanged.
@@ -38,3 +39,5 @@ When the repository can have multiple storages (added by the *add* command), you
 Unlike the *backup* procedure that reading the include/exclude patterns from a file, the *restore* procedure reads them from the command line.  If the patterns can cause confusion to the command line argument parser, `--` should be prepended to the patterns.  Please refer to the [[Include/Exclude Patterns]] section for how to specify patterns.
 
 The `-key` and `-key-passphrase` options are needed if the storage is encrypted by [[RSA encryption]].
+
+The `-persist` option will ignore chunk downloading errors and continue to restore other files.
