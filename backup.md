@@ -13,6 +13,8 @@ OPTIONS:
    -threads <n>                 number of uploading threads
    -limit-rate <kB/s>           the maximum upload rate (in kilobytes/sec)
    -dry-run                     dry run for testing, don't backup anything. Use with -stats and -d
+   -zstd-level <level>          set zstd compression level (fast, default, better, or best)
+   -zstd                        short for -zstd-level default
    -vss                         enable the Volume Shadow Copy service (Windows and macOS using APFS only)
    -vss-timeout <timeout>       the timeout in seconds to wait for the Volume Shadow Copy operation to complete
    -storage <storage name>      backup to the specified storage instead of the default one
