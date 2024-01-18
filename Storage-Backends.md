@@ -26,6 +26,7 @@ If the SFTP server is a Synology NAS, it is highly recommended to use the absolu
 </details>
 
 <details> <summary>Samba</summary>
+
 ```
 Storage URL:  smb://user@server[:port]/share/path
 ```
