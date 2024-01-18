@@ -25,6 +25,15 @@ If the SFTP server is a Synology NAS, it is highly recommended to use the absolu
 
 </details>
 
+<details> <summary>Samba</summary>
+```
+Storage URL:  smb://user@server[:port]/share/path
+```
+
+This backend is based on https://github.com/hirochachacha/go-smb2.
+
+</details>
+
 <details> <summary>Dropbox</summary>
 
 ```
