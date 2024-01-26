@@ -24,8 +24,9 @@ Duplicacy will attempt to retrieve in three ways the storage password and the st
 | Wasabi Key | DUPLICACY_WASABI_KEY | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_KEY | wasabi_key |
 | Wasabi Secret | DUPLICACY_WASABI_SECRET | DUPLICACY_&lt;STORAGENAME&gt;_WASABI_SECRET | wasabi_secret |
 | WebDAV password | DUPLICACY_WEBDAV_PASSWORD | DUPLICACY_&lt;STORAGENAME&gt;_WEBDAV_PASSWORD | webdav_password |
-| Storj API access key | DUPLICACY_STORJ_KEY | DUPLICACY_&lt;STORAGENAME&gt;_WEBDAV_STORJ_KEY | storj_key |
-| Storj passphrase | DUPLICACY_STORJ_PASSPHRASE | DUPLICACY_&lt;STORAGENAME&gt;_WEBDAV_STORJ_PASSPHRASE | storj_passphrase |
+| Storj API access key | DUPLICACY_STORJ_KEY | DUPLICACY_&lt;STORAGENAME&gt;_STORJ_KEY | storj_key |
+| Storj passphrase | DUPLICACY_STORJ_PASSPHRASE | DUPLICACY_&lt;STORAGENAME&gt;_STORJ_PASSPHRASE | storj_passphrase |
+| Samba password | DUPLICACY_SAMBA_PASSPHRASE | DUPLICACY_&lt;STORAGENAME&gt;_SMB_PASSWORD | smb_password |
 | RSA key passphrase | DUPLICACY_RSA_PASSPHRASE | DUPLICACY_&lt;STORAGENAME&gt;_RSA_PASSPHRASE | rsa_passphrase |
 
 
