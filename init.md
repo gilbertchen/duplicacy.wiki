@@ -10,7 +10,7 @@ OPTIONS:
    -chunk-size, -c <size>          the average size of chunks (default is 4M)
    -max-chunk-size, -max <size>    the maximum size of chunks (default is chunk-size*4)
    -min-chunk-size, -min <size>    the minimum size of chunks (default is chunk-size/4)
-   -zstd-level <level>             set zstd compression level (fast, default, better, or best)
+   -zstd-level <level>             set zstd compression level (fastest, default, better, or best)
    -zstd                           short for -zstd-level default
    -iterations <i>                 the number of iterations used in storage key derivation (default is 16384)
    -pref-dir <path>                alternate location for the .duplicacy directory (absolute or relative to current directory)
