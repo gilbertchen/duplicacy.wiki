@@ -26,7 +26,7 @@ Advanced Usage
 * [[Global Options]]
 * [[Exit Codes]]
 * [[Include/Exclude Patterns]]
-* [[Managing Passwords]]
+* [[Managing Passwords, Keys and Token Files]]
 * [[Cache]]
 * [[Pre-Command and Post-Command Scripts]]
 * [[Chunk Size]]
