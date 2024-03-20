@@ -179,9 +179,16 @@ Storage URL: gcd://path/to/storage (for My Drive)
              gcd://shareddrive@path/to/storage (for Shared Drive)
 ```
 
-To use Google Drive as the storage, you first need to download a token file from https://duplicacy.com/gcd_start by authorizing Duplicacy to access your Google Drive, and then enter the path to this token file to Duplicacy when prompted.
+To use Google Drive as the storage, you first need to download a token file from https://duplicacy.com/gcd_start by authorizing Duplicacy to access your Google Drive, and then enter the path to this token file to Duplicacy when prompted (during `init`). 
 
-Alternatively, you can [download](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts) a service account credential file which can be supplied to Duplicacy as a token file to access Google Drive.  You'll also need to add the email address of the service account to the share list of the storage directory, because by default the service account can't access any directories/files in Google Drive.
+Alternatively, you can [download](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts) a service account credential file which can be supplied to Duplicacy as a token file to access Google Drive.  After opening that link, this is an overview of the steps you need to take:
+1. Select an existing project or create a new one.
+1. Create a new service account at the "Service Accounts" page (record somewhere the email address associated with the service account).
+1. From the 3-dots of the new service account, choose "Manage keys" and then add a new key using the JSON format.
+1. The credential file should be automatically downloaded once the key is created.
+1. Enable the [Google Drive API](https://console.cloud.google.com/apis/api/drive.googleapis.com/) for the same project.
+
+You'll then need to share the Google Drive folder that you intend to use for storing your backup with the email address of the service account, because by default the service account can't access any directories/files in Google Drive.
 
 </details>
 
