@@ -166,7 +166,7 @@ Storage URL: b2://bucketname
 
 You'll need to enter the account id and the master application key.  However, if you are using an application key to access your B2 account, you'll need to enter the application key id and the application key instead.
 
-Backblaze's B2 storage is one of the least expensive (at 0.5 cent per GB per month, with a download fee of 1 cent per GB, plus additional charges for API calls).
+Backblaze's B2 storage is one of the least expensive (at 0.6 cent per GB per month, with free downloads for up to 3 x your monthly average storage (fee of 1 cent per GB thereafter), plus additional charges for API calls over the free quota).
 
 Please note that if you back up multiple repositories to the same bucket, the [lifecyle rules](https://www.backblaze.com/b2/docs/lifecycle_rules.html) of the bucket is recommended to be set to `Keep all versions of the file` which is the default one.  The `Keep prior versions for this number of days` option will work too if the number of days is more than 7.
 
