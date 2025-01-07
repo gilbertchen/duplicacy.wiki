@@ -21,6 +21,7 @@ OPTIONS:
    -key <private key>             the RSA private key to decrypt file chunks
    -key-passphrase <passphrase>   the passphrase to decrypt the RSA private key
    -threads <n>                   number of threads used to verify chunks
+   -persist                       continues even if errors occur
 
 ```
 The *check* command checks, for each specified snapshot, that all referenced chunks exist in the storage.
