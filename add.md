@@ -25,6 +25,7 @@ OPTIONS:
    -bit-identical                       (when using -copy) make the new storage bit-identical to also allow rsync etc.
    -repository <path>                   specify the path of the repository (instead of the current working directory)
    -key <public key>                    the RSA public key to encrypt file chunks
+   -erasure-coding <data shards>:<parity shards>        enable erasure coding to protect against storage corruption
 ```
 
 
@@ -100,6 +101,10 @@ This means of course, that the added storage can have a different password from 
 ### `-key <public key>`
 
 The `-key` option enables [[RSA encryption]].
+
+### `-erasure-coding <data shards>:<parity shards>`
+
+The `-erasure-coding` option enables [[Erasure coding]].
 
 # Notes
 
