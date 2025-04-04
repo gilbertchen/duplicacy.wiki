@@ -254,6 +254,8 @@ Storage URL:  webdav://username@server/path/to/storage (path relative to the hom
               webdav://username@server//path/to/storage (absolute path)
 ```
 
+Use `webdav-http` to disable SSL: `webdav-http://username@server/path/to/storage`
+
 </details>
 
 <details> <summary>File Fabric by Storage Made Easy </summary>
