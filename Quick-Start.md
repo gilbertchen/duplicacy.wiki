@@ -63,10 +63,10 @@ Since it uses the two-step fossil collection algorithm to clean chunks, you will
 $ duplicacy prune           # Chunks from deleted backups will be removed if deletion criteria are met
 ```
 
-To back up to multiple storages, use the *add* command to add a new storage.  The *add* command is similar to the *init* command, except that the first argument is a storage name used to distinguish different storages:
+To back up to multiple storages, use the *add* command to add a new storage.  The *add* command is similar to the *init* command, except that the first argument is a storage name used to distinguish different storages. You must use the `-copy` option and reference another storage if you wish the two storages to be "copy-compatible":
 
 ```sh
-$ duplicacy add s3 mywork s3://amazon.com/mybucket/path/to/storage
+$ duplicacy add -copy default s3 mywork s3://amazon.com/mybucket/path/to/storage
 ```
 
 You can back up to any storage by specifying the storage name:
