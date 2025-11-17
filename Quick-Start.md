@@ -78,6 +78,6 @@ $ duplicacy backup -storage s3
 However, backups created this way will be different on different storages if the repository has been changed between the two backup operations.  A better approach, is to use the *copy* command to copy specified backups from one storage to another:
 
 ```sh
-$ duplicacy copy -r 1 -to s3   # Copy backup at revision 1 to the s3 storage
-$ duplicacy copy -to s3        # Copy every backup to the s3 storage
+$ duplicacy copy -id mywork -r 1 -to s3   # Copy backup at revision 1 to the s3 storage
+$ duplicacy copy -to s3                   # Copy every backup to the s3 storage
 ```
