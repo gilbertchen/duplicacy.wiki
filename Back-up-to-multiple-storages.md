@@ -52,7 +52,7 @@ It is also possible to run the `copy` command directly on your onsite storage se
 mkdir -p \path\to\dummy\repository
 cd \path\to\dummy\repository
 duplicacy init repository_id onsite_storage_url
-duplicacy add -copy default offsite_storage --bit-identical repository_id offsite_storage_url
+duplicacy add -copy default -bit-identical offsite_storage repository_id offsite_storage_url
 duplicacy copy -from default -to offsite_storage
 ```
 
